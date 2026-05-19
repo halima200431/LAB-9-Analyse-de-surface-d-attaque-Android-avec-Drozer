@@ -1,0 +1,6 @@
+ID,Composant,Vulnérabilité ou observation,Confiance,Sévérité,Impact,Recommandation,Statut
+V1,sg.vantagepoint.uncrackable2.MainActivity,Activity principale exportée sans permission,Élevée,Moyenne,Lancement direct possible de l’application,Vérifier que seule l’Activity principale est exportée,À vérifier
+V2,Services,Aucun service exporté identifié,Élevée,Faible,Surface d’attaque réduite,Garder les services internes non exportés,Conforme
+V3,Broadcast Receivers,Aucun receiver identifié,Élevée,Faible,Aucun déclenchement externe observé,Éviter les receivers exportés sans permission,Conforme
+V4,Content Providers,Aucun provider identifié et aucune URI accessible,Élevée,Faible,Aucun accès externe aux données observé,Protéger tout provider futur avec permission,Conforme
+V5,Permissions,Permission POST_NOTIFICATIONS déclarée,Moyenne,Faible,Permission non critique pour l’analyse IPC,Appliquer le principe du moindre privilège,À vérifier

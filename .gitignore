@@ -1,0 +1,13 @@
+# APK files
+*.apk
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*.tmp
+*.bak
+
+# Logs
+*.log
