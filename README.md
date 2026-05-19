@@ -120,6 +120,7 @@ Le package installé pour Drozer Agent est :
 ```text
 com.withsecure.dz
 ```
+<img width="468" height="800" alt="image" src="https://github.com/user-attachments/assets/0d13fa35-886c-4ddb-a3a0-51cb720f0bc7" />
 
 ---
 
@@ -198,6 +199,7 @@ Résultat obtenu :
 drozer Console (v3.1.0)
 dz>
 ```
+<img width="938" height="391" alt="image" src="https://github.com/user-attachments/assets/f056a17c-b31e-4880-b19c-fcf7d0e8dca7" />
 
 La présence de l’invite `dz>` confirme que la console Drozer est connectée à l’agent installé dans l’émulateur.
 
@@ -226,6 +228,7 @@ Available Permissions:
  - android.permission.USE_LOOPBACK_INTERFACE
  - com.withsecure.dz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ```
+<img width="957" height="163" alt="image" src="https://github.com/user-attachments/assets/d5f17819-40e1-4611-a09e-45e2aec12a8f" />
 
 Ce résultat montre que Drozer dispose bien d’un contexte applicatif Android et qu’il peut interagir avec l’environnement de l’émulateur.
 
@@ -244,6 +247,7 @@ Résultat obtenu :
 ```text
 uid=10230(u0_a230) gid=10230(u0_a230) groups=10230(u0_a230),3003(inet),9997(everybody),20230(u0_a230_cache),50230(all_a230) context=u:r:untrusted_app_32:s0:c230,c256,c512,c768
 ```
+<img width="975" height="96" alt="image" src="https://github.com/user-attachments/assets/267b49c1-1af1-44dd-9625-0042d7679f57" />
 
 Ce résultat confirme que Drozer s’exécute comme une application Android classique dans le contexte utilisateur de l’émulateur.
 
@@ -266,6 +270,8 @@ Android version: 17
 Model: sdk_gphone16k_x86_64
 Manufacturer: Google
 ```
+<img width="527" height="232" alt="image" src="https://github.com/user-attachments/assets/dd82b71d-3d20-451e-917f-cc3701c5beda" />
+
 
 L’environnement d’analyse est donc un émulateur Android Google basé sur l’image `sdk_gphone16k_x86_64`.
 
@@ -284,6 +290,8 @@ Résultat obtenu :
 ```text
 /proc/version: open failed: EACCES (Permission denied)
 ```
+
+<img width="900" height="136" alt="image" src="https://github.com/user-attachments/assets/c36890aa-c28c-4926-9e0d-4d66909a30c6" />
 
 Cette erreur n’est pas bloquante.  
 Elle signifie que Drozer n’a pas l’autorisation de lire le fichier `/proc/version` sur cette version d’Android.  
@@ -304,6 +312,8 @@ Résultat obtenu :
 ```text
 owasp.mstg.uncrackable2 (Uncrackable Level 2)
 ```
+
+<img width="690" height="65" alt="image" src="https://github.com/user-attachments/assets/e24eb415-29e3-4b40-82aa-adfcdb90b3b9" />
 
 Le package de l’application analysée est donc :
 
@@ -342,6 +352,8 @@ Package: owasp.mstg.uncrackable2
   - None
 ```
 
+<img width="952" height="350" alt="image" src="https://github.com/user-attachments/assets/1ee7eebf-b46a-4f42-8e16-460fb77400ad" />
+
 ### Interprétation
 
 L’application analysée est **Uncrackable Level 2**, identifiée par le package `owasp.mstg.uncrackable2`.
@@ -374,6 +386,8 @@ Attack Surface:
   0 services exported
 ```
 
+<img width="688" height="148" alt="image" src="https://github.com/user-attachments/assets/7e55471d-5b0a-470f-b4a6-e9c7f78b63e0" />
+
 ### Interprétation
 
 L’application expose :
@@ -405,6 +419,8 @@ Package: owasp.mstg.uncrackable2
     Permission: null
 ```
 
+<img width="598" height="131" alt="image" src="https://github.com/user-attachments/assets/22900dcd-e5c9-4957-acae-197c53bf06f0" />
+
 Commande utilisée pour afficher les intent-filters :
 
 ```text
@@ -412,17 +428,7 @@ run app.activity.info -a owasp.mstg.uncrackable2 -i
 ```
 
 Résultat obtenu :
-
-```text
-Package: owasp.mstg.uncrackable2
-  sg.vantagepoint.uncrackable2.MainActivity
-    Permission: null
-    Intent Filter:
-      Actions:
-        - android.intent.action.MAIN
-      Categories:
-        - android.intent.category.LAUNCHER
-```
+<img width="635" height="226" alt="image" src="https://github.com/user-attachments/assets/731e1743-2586-41bb-8d9d-bd11755ddc19" />
 
 ### Interprétation
 
@@ -455,11 +461,8 @@ run app.service.info -a owasp.mstg.uncrackable2
 ```
 
 Résultat obtenu :
+<img width="593" height="112" alt="image" src="https://github.com/user-attachments/assets/58e9b524-9abc-4a4a-91b0-0ab989fd48b9" />
 
-```text
-Package: owasp.mstg.uncrackable2
-  No exported services.
-```
 
 ### Interprétation
 
@@ -478,10 +481,10 @@ run app.broadcast.info -a owasp.mstg.uncrackable2
 
 Résultat obtenu :
 
-```text
-Package: owasp.mstg.uncrackable2
-  No matching receivers.
-```
+
+
+<img width="615" height="112" alt="image" src="https://github.com/user-attachments/assets/1c87119b-6d23-4557-9e1f-a0fe8640cf7e" />
+
 
 ### Interprétation
 
@@ -500,10 +503,8 @@ run app.provider.info -a owasp.mstg.uncrackable2
 
 Résultat obtenu :
 
-```text
-Package: owasp.mstg.uncrackable2
-  No matching providers.
-```
+
+<img width="612" height="87" alt="image" src="https://github.com/user-attachments/assets/4b7484c3-d0ce-4f45-8d92-218157bb0e56" />
 
 Commande utilisée pour rechercher les URI accessibles :
 
